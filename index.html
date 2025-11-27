@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ztech | Desenvolvimento de Software e Inteligência Artificial</title>
+    <!-- Carrega o Tailwind CSS para um design moderno e responsivo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        /* Estilo personalizado para a fonte Inter e um fundo escuro */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0b0f19; /* Fundo muito escuro, quase preto */
+            color: #e5e7eb; /* Cor do texto claro */
+        }
+        /* Efeito de gradiente para o texto do logo/título */
+        .gradient-text {
+            /* Cor mais futurista e alinhada com IA: Roxo/Ciano */
+            background-image: linear-gradient(to right, #a78bfa, #22d3ee); 
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        /* Animação sutil para a seção Hero - ajustado para o novo gradiente */
+        @keyframes pulse-glow {
+            0% { box-shadow: 0 0 10px rgba(34, 211, 238, 0.5); }
+            50% { box-shadow: 0 0 20px rgba(167, 139, 250, 0.7); }
+            100% { box-shadow: 0 0 10px rgba(34, 211, 238, 0.5); }
+        }
+        .animated-card {
+            animation: pulse-glow 3s infinite alternate;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- 1. Header e Navegação (Estático no topo) -->
+    <header class="bg-gray-900 shadow-lg sticky top-0 z-50">
+        <!-- O max-w-7xl mx-auto centraliza o conteúdo. O px-4/6/8 garante o espaçamento lateral. -->
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo Ztech: O Tailwind a coloca no canto esquerdo da nav -->
+            <div class="text-3xl font-extrabold tracking-tight">
+                <span class="gradient-text">Ztech</span>
+            </div>
+            <!-- Menu de Navegação -->
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="text-gray-300 hover:text-white transition duration-300">Início</a>
+                <a href="#services" class="text-gray-300 hover:text-white transition duration-300">Soluções</a>
+                <a href="#about" class="text-gray-300 hover:text-white transition duration-300">Sobre</a>
+                <a href="#contact" class="text-gray-300 hover:text-white transition duration-300">Contato</a>
+            </div>
+            <!-- Botão de Ação -->
+            <a href="#contact" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 px-4 rounded-lg transition duration-300 hidden md:block">
+                Inicie Seu Projeto
+            </a>
+            <!-- Menu mobile (simplesmente escondido por agora) -->
+            <button class="md:hidden text-gray-300 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 2. Seção Hero (Destaque principal) -->
+        <section id="home" class="py-24 md:py-32 text-center max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-4">
+                Desenvolvimento de Software e <span class="gradient-text">Inteligência Artificial.</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-400 max-w-4xl mx-auto mb-8">
+                A Ztech é o seu polo de inovação, criando sistemas customizados e soluções de IA que definem o futuro.
+            </p>
+            <a href="#services" class="inline-block bg-purple-600 hover:bg-purple-700 text-white font-bold text-lg py-3 px-8 rounded-full shadow-lg transform hover:scale-105 transition duration-300 ease-in-out">
+                Explore Nossas Soluções
+            </a>
+            
+            <!-- Indicador visual tecnológico -->
+            <div class="mt-16 flex justify-center">
+                <div class="bg-gray-800 p-6 rounded-2xl animated-card transition duration-500 border border-cyan-400/30">
+                    <p class="text-sm font-mono text-cyan-400">&lt;AI-Powered /&gt;</p>
+                    <p class="text-lg font-semibold mt-1">Sistemas Inteligentes, Código Escalável</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Seção de Serviços/Soluções -->
+        <section id="services" class="py-20 bg-gray-900">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl font-extrabold mb-12">Nossas <span class="gradient-text">Soluções Chave</span></h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                    
+                    <!-- Card 1: Desenvolvimento de Software Customizado -->
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-xl hover:shadow-cyan-500/50 transition duration-300 transform hover:-translate-y-1">
+                        <!-- Ícone de código -->
+                        <svg class="w-12 h-12 mx-auto text-cyan-400 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                        <h3 class="text-2xl font-semibold mb-3">Software Customizado</h3>
+                        <p class="text-gray-400">Desenvolvimento de plataformas web e mobile robustas, pensadas para o crescimento do seu negócio.</p>
+                    </div>
+
+                    <!-- Card 2: Inteligência Artificial & Machine Learning -->
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-xl hover:shadow-purple-500/50 transition duration-300 transform hover:-translate-y-1">
+                        <!-- Ícone de IA/cérebro/chip -->
+                        <svg class="w-12 h-12 mx-auto text-purple-400 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 10v2M19 10v2M2 10h2m16 0h2M7 10h10a5 5 0 01-10 0zM7 14h10a5 5 0 01-10 0z"></path></svg>
+                        <h3 class="text-2xl font-semibold mb-3">Inteligência Artificial</h3>
+                        <p class="text-gray-400">Implementação de modelos de Machine Learning, processamento de dados e automação inteligente.</p>
+                    </div>
+
+                    <!-- Card 3: Arquitetura e Deploy Cloud -->
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-xl hover:shadow-indigo-500/50 transition duration-300 transform hover:-translate-y-1">
+                        <!-- Ícone de Cloud -->
+                        <svg class="w-12 h-12 mx-auto text-indigo-400 mb-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M2 10a8 8 0 1116 0A8 8 0 012 10zm6-3a2 2 0 114 0 2 2 0 01-4 0zm6 5a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                        <h3 class="text-2xl font-semibold mb-3">Arquitetura Cloud</h3>
+                        <p class="text-gray-400">Otimização e deploy escalável de aplicações e modelos de IA em ambientes de nuvem.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 4. Seção Sobre Nós -->
+        <section id="about" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-extrabold">Por Que Escolher a <span class="gradient-text">Ztech</span>?</h2>
+            </div>
+            <div class="lg:flex lg:items-center lg:space-x-12">
+                <div class="lg:w-1/2">
+                    <p class="text-lg text-gray-400 mb-6 leading-relaxed">
+                        Somos um polo de **Desenvolvimento de Software e Inteligência Artificial**, focado em resolver problemas complexos com soluções elegantes e eficientes. Nossa equipe é composta por engenheiros de software e cientistas de dados com experiência de ponta.
+                    </p>
+                    <p class="text-lg text-gray-400 leading-relaxed">
+                        Nosso DNA é criar sistemas robustos, utilizando metodologias ágeis e arquiteturas que permitem que suas soluções de IA e software sejam não apenas funcionais, mas também escaláveis globalmente, seguindo as melhores práticas de mercado e o foco em Cloud Computing.
+                    </p>
+                </div>
+                <div class="lg:w-1/2 mt-10 lg:mt-0">
+                    <!-- Placeholder de imagem tecnológica ou diagrama -->
+                    <div class="bg-gray-800 border border-purple-500/50 p-6 rounded-xl text-center">
+                        <!-- Ícone que representa IA e Código -->
+                        <svg class="w-16 h-16 mx-auto text-purple-400 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        <p class="text-xl font-semibold text-white">Engenharia de Software e Data Science</p>
+                        <p class="text-sm text-gray-500">Codificando o futuro com dados e algoritmos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Seção Contato Simples (Chamada para Ação Final) -->
+        <section id="contact" class="py-20 bg-gray-900 text-center">
+            <div class="max-w-4xl mx-auto px-4">
+                <h2 class="text-4xl font-extrabold mb-4">Pronto para a Transformação Digital?</h2>
+                <p class="text-xl text-gray-400 mb-8">
+                    Fale com nossos especialistas em software e IA para entender como podemos levar seu projeto ao próximo nível.
+                </p>
+                <a href="mailto:contato@ztech.com" class="inline-block bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-lg py-3 px-10 rounded-lg shadow-2xl transform hover:scale-105 transition duration-300">
+                    Inicie Seu Projeto Hoje
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- 6. Footer -->
+    <footer class="bg-gray-800 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-400 text-sm">
+            <p>&copy; <span id="current-year"></span> Ztech. Todos os direitos reservados. | Polo de Inovação em Software e IA.</p>
+            <div class="mt-2 space-x-4">
+                <a href="#" class="hover:text-white transition duration-300">Privacidade</a>
+                <span class="text-gray-600">|</span>
+                <a href="#" class="hover:text-white transition duration-300">Termos</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Define o ano atual no footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Adiciona um listener para rolagem suave ao clicar nos links de navegação
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
